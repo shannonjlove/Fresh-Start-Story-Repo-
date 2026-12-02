@@ -1,0 +1,15 @@
+{
+  "agenda_date": "2026-12-01",
+  "versions": [
+    {
+      "version": 1,
+      "sha256": "3c9d91f0aacb85ba2910b417c81cf2a36331b606d822e496fe14241494c77ed3",
+      "pdf_sha256": "fff0a5bbae49081f3c996a44093f8a7a2c65faf494c3525b8eec3e65c9c8aa2f",
+      "html": "211100__2026-12-01__fresh-start-team-agenda__FS-AGENDA-2026-12-01__v001__3c9d91f0.html",
+      "pdf": "211100__2026-12-01__fresh-start-team-agenda__FS-AGENDA-2026-12-01__v001__3c9d91f0.pdf",
+      "source_commit": "82b98772ee66b4a4be77d6447fbc7d32400205ee",
+      "source_path": "fresh-start/agenda-2026-12-01.html",
+      "saved_at_utc": "2026-12-02T02:10:21.322977+00:00"
+    }
+  ]
+}
