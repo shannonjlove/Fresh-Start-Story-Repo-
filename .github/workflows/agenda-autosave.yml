@@ -1,0 +1,39 @@
+name: Autosave published agendas
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/agenda-autosave.yml'
+      - '700000_AUTOMATION/710000_AGENDA_AUTOSAVE/**'
+permissions:
+  contents: write
+concurrency:
+  group: agenda-autosave
+  cancel-in-progress: false
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install PDF renderer
+        run: |
+          python -m pip install playwright==1.56.0
+          python -m playwright install --with-deps chromium
+      - name: Capture new or changed agendas
+        run: python 700000_AUTOMATION/710000_AGENDA_AUTOSAVE/710000_autosave_agendas.py
+      - name: Commit archive changes
+        run: |
+          git add 200000_PROJECTS/210000_FRESH_START/211000_MEETINGS/211100_AGENDAS
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'Fresh Start Agenda Archive'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Autosave published agenda versions and PDFs'
+          git pull --rebase origin main
+          git push origin HEAD:main
