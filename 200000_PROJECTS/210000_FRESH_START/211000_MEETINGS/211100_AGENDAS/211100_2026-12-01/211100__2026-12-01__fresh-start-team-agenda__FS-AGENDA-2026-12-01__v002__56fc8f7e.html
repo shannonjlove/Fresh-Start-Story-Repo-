@@ -1,0 +1,236 @@
+<!doctype html><html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Fresh Start — Team Meeting Agenda</title><meta name="description" content="Fresh Start team agenda: Junk to Sold episode format, production coordination and open decisions."><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&amp;family=Inter:wght@400;600;700&amp;family=Montserrat:wght@600&amp;display=swap"><style>/* Fresh Start Furniture Co. brand theme
+   Source: freshstartfurniture.co (header bar, buttons, feature strip, footer) and the
+   Fresh Start logo. Sage/forest green, slate blue-gray, white; heavy rounded headlines
+   in sentence case; clean sans body; spaced-caps wordmark. */
+:root{
+  /* core palette */
+  --fs-forest:#415942; --fs-forest-2:#536C55; --fs-sage:#89A78B; --fs-sage-pale:#E6EEE4;
+  --fs-slate:#89A1A9; --fs-slate-deep:#5B7780; --fs-cloud:#F3F4F6; --fs-white:#FFFFFF;
+  --fs-ink:#1B211C; --fs-star:#F5B301;
+
+  --bg:#F4F5F2; --paper:#FFFFFF; --panel:#FFFFFF; --card:#FFFFFF; --soft:#EAF0E8;
+  --ink:#1B211C; --fg:#1B211C; --muted:#5C675E; --mut:#5C675E;
+  --rule:#DCE2DA; --line:#DCE2DA;
+  --accent:#415942; --acc:#415942; --accent-ink:#FFFFFF; --ok:#415942;
+  --oak:#5B7780;
+  --band:#415942; --band-ink:#FFFFFF;
+  --tag:#E6EEE4; --tag-ink:#2E3F2F;
+
+  --display:"Fredoka","Avenir Next Rounded","Nunito",system-ui,sans-serif;
+  --body:"Inter","Helvetica Neue",Helvetica,Arial,system-ui,sans-serif;
+  --mono:"Inter","Helvetica Neue",Helvetica,Arial,system-ui,sans-serif;
+  --logo:"Montserrat","Helvetica Neue",Arial,sans-serif;
+  --f-display:var(--display); --f-body:var(--body); --f-mono:var(--mono);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#111512; --paper:#1A1F1B; --panel:#1A1F1B; --card:#1A1F1B; --soft:#232A24;
+  --ink:#EDF1EC; --fg:#EDF1EC; --muted:#A4B0A6; --mut:#A4B0A6;
+  --rule:#2A322B; --line:#2A322B;
+  --accent:#9DBB9F; --acc:#9DBB9F; --accent-ink:#0F1610; --ok:#9DBB9F;
+  --oak:#A9C0C7; --band:#2C3D2D; --band-ink:#F2F5F1; --tag:#27322A; --tag-ink:#D5E3D5;
+  color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#111512; --paper:#1A1F1B; --panel:#1A1F1B; --card:#1A1F1B; --soft:#232A24;
+  --ink:#EDF1EC; --fg:#EDF1EC; --muted:#A4B0A6; --mut:#A4B0A6;
+  --rule:#2A322B; --line:#2A322B;
+  --accent:#9DBB9F; --acc:#9DBB9F; --accent-ink:#0F1610; --ok:#9DBB9F;
+  --oak:#A9C0C7; --band:#2C3D2D; --band-ink:#F2F5F1; --tag:#27322A; --tag-ink:#D5E3D5;
+  color-scheme:dark}
+
+/* type: heavy rounded headlines in sentence case, like the site's "Used & Refurbished Furniture Store" */
+body{font-family:var(--body)}
+h1,h2,h3,h4{font-family:var(--display)!important;text-transform:none!important;letter-spacing:-.005em!important;font-weight:700!important}
+h1{font-size:clamp(40px,6.4vw,84px)!important;line-height:1.04!important}
+h2{font-size:clamp(30px,4.4vw,54px)!important;line-height:1.08!important}
+h3{line-height:1.18!important}
+/* wordmark: spaced caps in sage, like the logo */
+.brand,nav .brand{font-family:var(--logo)!important;font-weight:600!important;letter-spacing:.2em!important;text-transform:uppercase!important;color:var(--fs-sage)!important}
+/* display-type elements outside h1–h3 also go sentence case, like the site */
+.sub,.role,.title .role,.promise p,.cred b,.comps td:first-child,.thumb b,.tier .rt,.rail b,.key b,.ph b,.gc b,.e .price,.st .n,.beat .n,.stat b,.hero .sub,.cover-sub,.role-title,.stamp,.duty h3{text-transform:none!important;letter-spacing:0!important;font-family:var(--display)!important}
+html,body{overflow-x:clip}
+[hidden]{display:none!important}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--body)}header{background:var(--fs-forest);color:white;padding:38px 24px}header .inner,main,nav{max-width:900px;margin:auto}header .brand{color:#C3D9C4!important;font-size:12px}header h1{font-size:clamp(36px,6vw,62px)!important}header p{color:var(--fs-sage-pale)}nav{display:flex;gap:8px;flex-wrap:wrap;padding:16px}nav a,button{border:1px solid var(--rule);background:white;color:var(--fs-forest);padding:10px 15px;border-radius:24px;font:inherit;text-decoration:none}section{background:white;margin:16px;padding:30px;border-radius:14px}h2{font-size:clamp(28px,4vw,40px)!important}h3{font-size:21px;margin-bottom:5px}p{margin:8px 0 14px}li{margin-bottom:8px}article{border-bottom:1px solid var(--rule);padding:8px 0}table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:10px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}th{background:var(--fs-sage-pale)}a{color:var(--fs-slate-deep)}.note,.sources{font-size:13px;color:var(--muted)}.lead{font-size:20px}.diagram svg{width:100%;height:auto}.mobile-diagram{display:none}footer{padding:24px;text-align:center;font-size:12px}@media(max-width:550px){section{margin:10px;padding:20px}header{padding:28px 22px}.diagram{display:none}.mobile-diagram{display:block}table,tbody,tr,td{display:block}thead,th{display:none}tr{border:1px solid var(--rule);margin-bottom:12px;border-radius:8px}td{border:0;padding:7px 10px}td:first-child{background:var(--fs-sage-pale);font-weight:700}}@media print{header,nav,button,footer{display:none}section{break-after:page;margin:0;padding:0}.mobile-diagram{display:none}.diagram{display:block}body{font-size:10pt}h2{font-size:24pt!important}table{font-size:9pt}}button{cursor:pointer;min-height:44px}button:focus-visible,a:focus-visible{outline:3px solid #5B7780;outline-offset:3px}#share-status{width:100%;font-size:14px}td{overflow-wrap:anywhere}@media(max-width:550px){td[data-label]:not(:first-child)::before{content:attr(data-label) ": ";font-weight:700}}@media print{#share-status{display:none}}</style></head><body><header><div class="inner"><div class="brand">Fresh Start / LoveYOU</div><h1>Junk to Sold.<br>Inside the episode.</h1><p>Team agenda + segment format · Prepared December 1, 2026 · v7</p></div></header><nav><a href="#s1">1. One format. A story worth returning to.</a><a href="#s2">2. The working meeting</a><a href="#s3">3. Episode segment format</a><a href="#s4">4. Turn the format into a workable production</a><a href="#s5">5. YouTube lessons: apply, test, verify</a><a href="#s6">6. Decisions, owners and next actions</a><button onclick="window.print()">Print / Save PDF</button><button type="button" id="share-agenda">Share agenda</button><button type="button" id="download-agenda">Download HTML</button><span id="share-status" role="status" aria-live="polite"></span></nav><main><section id="s1"><h2>One format. A story worth returning to.</h2>
+<p class="lead"><b>Junk to Sold remains the primary episode format and action generator.</b> Follow a piece from discovery through transformation to sale. The furniture provides the immediate goal; the people and business give that goal meaning.</p>
+<p>Shannon J. Love and the LoveYOU production team tell and arrange the story: development, segment structure, production planning, direction and editorial decisions. Karl and Lauren contribute expertise and real activity within scheduled windows that respect their full-time warehouse responsibilities.</p>
+<h3>What the new YouTube reference adds</h3>
+<ul><li><b>Hook and promise:</b> open with a truthful moment of tension, then establish what the viewer will see and why it matters.</li><li><b>Structure and payoff:</b> give each episode a clear beginning, evolving decisions and an honest outcome, followed by a brief next-chapter invitation.</li><li><b>Packaging:</b> develop the title and thumbnail with the story. They should promise the same experience that the opening delivers.</li><li><b>Audience learning:</b> review how viewers respond at specific segments, then improve the next episode rather than copying a generic formula.</li><li><b>Franchise thinking:</b> build a consistent identity, a repeatable production rhythm and potential revenue beyond advertising as the audience and operating model develop.</li></ul>
+<h3>The story layers</h3>
+<p><b>Main action:</b> the piece, its transformation and the sale. <b>Supporting layers:</b> warehouse/vlog moments, Karl’s history, Fresh Start’s formation, earlier challenges and successes, current pressures and future opportunities. Insert these only when they illuminate a choice or change the stakes, then return to the piece.</p>
+<h3>Runtime proposal for discussion</h3>
+<p>Use an <b>18-minute pilot map</b> to test the segment structure; allow a shorter or longer cut when the footage earns it. This is a new editorial proposal, not an approved runtime or a YouTube requirement. The attached graphic lists several length bands; it does not establish a universal best length for Fresh Start.</p>
+<p class="note">Team working edition · Prepared December 1, 2026 · v7. Date/time and assignments remain to be confirmed. The new reference informs creative discussion; its rankings, star ratings, demographics and revenue percentages are not treated as verified benchmarks.</p>
+</section><section id="s2"><h2>The working meeting</h2><p><b>Suggested participants:</b> Shannon, Karl, Lauren, production representatives and Zach or the designated warehouse lead. Meeting date/time: to be confirmed.</p><p><b>Flexible meeting length:</b> Allow as much or as little time as needed to address the open items and agree on next steps.</p><article><h3>Creative direction + audience</h3><p>Confirm the franchise promise, intended viewer and Junk to Sold-led approach. Agree what the audience should feel, learn and want to watch next.</p></article><article><h3>Walk the segment diagram</h3><p>Discuss the nine segments, flexible timing, hook/payoff and where history or vlog material genuinely helps. Approve a pilot structure and an honest unsold-piece ending.</p></article><article><h3>Pilot pieces + operating rules</h3><p>Choose candidates; settle budget, daily price-drop calculation, price floor, sales outlets, cost tally and authority for exceptions.</p></article><article><h3>Roles + warehouse coordination</h3><p>Confirm Shannon’s editorial leadership, production editor/finishing support, warehouse liaison and backup, capture windows, staff time limits and review/approval route.</p></article><article><h3>Footage + history + rights</h3><p>Confirm current footage, archive access/backup, factual outline, missing scenes, interview needs and permissions. Assign the next handoff.</p></article><article><h3>Titles, thumbnails + performance</h3><p>Choose packaging approaches, analytics access/owner and pilot review measures. Separate audience evidence from assumptions.</p></article><article><h3>Schedule, scope + release readiness</h3><p><b>The first payment must be made this week.</b> Confirm the payment arrangements and responsible contact during the meeting.</p><p>Rebuild dates from readiness; confirm shoot/post authorization, resources, clearances, distribution and sustainable release cadence.</p></article><article><h3>Decisions + next check-in</h3><p>Read back each decision, owner, deadline and approval dependency. Park unresolved items with a next action.</p></article><p class="note">Bring candidate pieces, footage-access status, the current outline, available cuts, operational constraints and production availability. Detailed commercial terms stay with the relevant decision-makers.</p></section><section id="s3"><h2>Episode segment format</h2><p class="note">Proposed screen-time map. The actual furniture journey may take several days; edit timing is not a shoot schedule.</p><div class="diagram"><svg width="500" height="650" viewBox="0 0 500 650" preserveAspectRatio="xMinYMin meet" viewBox="0 0 500 650" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="500" height="650"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-650)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="500" height="650" rx="8" ry="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(95%,96%,94%); fill-rule: evenodd;"/>
+			<rect x="0" y="562" width="500" height="88" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(25%,34%,25%); fill-rule: evenodd;"/>
+			<text x="18" y="630" style="font-family: Montserrat; font-weight:600; font-size: 9px;fill: rgb(76%,85%,76%); stroke:none;" transform="translate(0,1260) scale(1,-1)">FRESH START / LOVEYOU</text>
+			<text x="18" y="600" style="font-family: Fredoka; font-weight:700; font-size: 24px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,1200) scale(1,-1)">Inside a Junk to Sold episode</text>
+			<text x="18" y="578" style="font-family: Inter; font-weight:400; font-size: 9px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,1156) scale(1,-1)">Proposed 18-minute pilot map · Flexible edit timing, not a fixed runtime</text>
+			<rect x="15" y="506" width="330" height="46" rx="5" ry="5" style="stroke: rgb(86%,88%,85%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="15" y="506" width="5" height="46" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(25%,34%,25%); fill-rule: evenodd;"/>
+			<text x="27" y="535" style="font-family: Fredoka; font-weight:700; font-size: 13px;fill: rgb(25%,34%,25%); stroke:none;" transform="translate(0,1070) scale(1,-1)">01</text>
+			<text x="52" y="536" style="font-family: Fredoka; font-weight:700; font-size: 12px;fill: rgb(25%,34%,25%); stroke:none;" transform="translate(0,1072) scale(1,-1)">Cold open</text>
+			<text x="254" y="537" style="font-family: Inter; font-weight:700; font-size: 8px;fill: rgb(35%,46%,50%); stroke:none;" transform="translate(0,1074) scale(1,-1)">00:00-00:30</text>
+			<text x="52" y="520" style="font-family: Inter; font-weight:400; font-size: 8.2px;fill: rgb(10%,12%,10%); stroke:none;" transform="translate(0,1040) scale(1,-1)">A real high-stakes glimpse. Will this piece pay off?</text>
+			<path d="M 32,505 L 32,502 Z" style="stroke: rgb(35%,46%,50%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="29 503, 35 503, 32 500" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(35%,46%,50%); fill-rule: evenodd;"/>
+			<rect x="15" y="455" width="330" height="46" rx="5" ry="5" style="stroke: rgb(86%,88%,85%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="15" y="455" width="5" height="46" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(25%,34%,25%); fill-rule: evenodd;"/>
+			<text x="27" y="484" style="font-family: Fredoka; font-weight:700; font-size: 13px;fill: rgb(25%,34%,25%); stroke:none;" transform="translate(0,968) scale(1,-1)">02</text>
+			<text x="52" y="485" style="font-family: Fredoka; font-weight:700; font-size: 12px;fill: rgb(25%,34%,25%); stroke:none;" transform="translate(0,970) scale(1,-1)">The find + the promise</text>
+			<text x="254" y="486" style="font-family: Inter; font-weight:700; font-size: 8px;fill: rgb(35%,46%,50%); stroke:none;" transform="translate(0,972) scale(1,-1)">00:30-01:30</text>
+			<text x="52" y="469" style="font-family: Inter; font-weight:400; font-size: 8.2px;fill: rgb(10%,12%,10%); stroke:none;" transform="translate(0,938) scale(1,-1)">Meet the piece, its source and the goal.</text>
+			<path d="M 32,454 L 32,451 Z" style="stroke: rgb(35%,46%,50%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="29 452, 35 452, 32 449" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(35%,46%,50%); fill-rule: evenodd;"/>
+			<rect x="15" y="404" width="330" height="46" rx="5" ry="5" style="stroke: rgb(86%,88%,85%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="15" y="404" width="5" height="46" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(25%,34%,25%); fill-rule: evenodd;"/>
+			<text x="27" y="433" style="font-family: Fredoka; font-weight:700; font-size: 13px;fill: rgb(25%,34%,25%); stroke:none;" transform="translate(0,866) scale(1,-1)">03</text>
+			<text x="52" y="434" style="font-family: Fredoka; font-weight:700; font-size: 12px;fill: rgb(25%,34%,25%); stroke:none;" transform="translate(0,868) scale(1,-1)">The team makes a plan</text>
+			<text x="254" y="435" style="font-family: Inter; font-weight:700; font-size: 8px;fill: rgb(35%,46%,50%); stroke:none;" transform="translate(0,870) scale(1,-1)">01:30-03:00</text>
+			<text x="52" y="418" style="font-family: Inter; font-weight:400; font-size: 8.2px;fill: rgb(10%,12%,10%); stroke:none;" transform="translate(0,836) scale(1,-1)">Assess condition, potential value and the restoration bet.</text>
+			<path d="M 32,403 L 32,400 Z" style="stroke: rgb(35%,46%,50%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="29 401, 35 401, 32 398" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(35%,46%,50%); fill-rule: evenodd;"/>
+			<rect x="15" y="353" width="330" height="46" rx="5" ry="5" style="stroke: rgb(86%,88%,85%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="15" y="353" width="5" height="46" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(53%,65%,54%); fill-rule: evenodd;"/>
+			<text x="27" y="382" style="font-family: Fredoka; font-weight:700; font-size: 13px;fill: rgb(25%,34%,25%); stroke:none;" transform="translate(0,764) scale(1,-1)">04</text>
+			<text x="52" y="383" style="font-family: Fredoka; font-weight:700; font-size: 12px;fill: rgb(25%,34%,25%); stroke:none;" transform="translate(0,766) scale(1,-1)">The work begins</text>
+			<text x="254" y="384" style="font-family: Inter; font-weight:700; font-size: 8px;fill: rgb(35%,46%,50%); stroke:none;" transform="translate(0,768) scale(1,-1)">03:00-06:00</text>
+			<text x="52" y="367" style="font-family: Inter; font-weight:400; font-size: 8.2px;fill: rgb(10%,12%,10%); stroke:none;" transform="translate(0,734) scale(1,-1)">Follow the craft, materials and first attempt.</text>
+			<path d="M 32,352 L 32,349 Z" style="stroke: rgb(35%,46%,50%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="29 350, 35 350, 32 347" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(35%,46%,50%); fill-rule: evenodd;"/>
+			<rect x="15" y="302" width="330" height="46" rx="5" ry="5" style="stroke: rgb(86%,88%,85%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="15" y="302" width="5" height="46" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(53%,65%,54%); fill-rule: evenodd;"/>
+			<text x="27" y="331" style="font-family: Fredoka; font-weight:700; font-size: 13px;fill: rgb(25%,34%,25%); stroke:none;" transform="translate(0,662) scale(1,-1)">05</text>
+			<text x="52" y="332" style="font-family: Fredoka; font-weight:700; font-size: 12px;fill: rgb(25%,34%,25%); stroke:none;" transform="translate(0,664) scale(1,-1)">A test of the plan</text>
+			<text x="254" y="333" style="font-family: Inter; font-weight:700; font-size: 8px;fill: rgb(35%,46%,50%); stroke:none;" transform="translate(0,666) scale(1,-1)">06:00-08:00</text>
+			<text x="52" y="316" style="font-family: Inter; font-weight:400; font-size: 8.2px;fill: rgb(10%,12%,10%); stroke:none;" transform="translate(0,632) scale(1,-1)">A real discovery, constraint or consequential choice.</text>
+			<path d="M 32,301 L 32,298 Z" style="stroke: rgb(35%,46%,50%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="29 299, 35 299, 32 296" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(35%,46%,50%); fill-rule: evenodd;"/>
+			<rect x="15" y="251" width="330" height="46" rx="5" ry="5" style="stroke: rgb(86%,88%,85%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="15" y="251" width="5" height="46" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(53%,65%,54%); fill-rule: evenodd;"/>
+			<text x="27" y="280" style="font-family: Fredoka; font-weight:700; font-size: 13px;fill: rgb(25%,34%,25%); stroke:none;" transform="translate(0,560) scale(1,-1)">06</text>
+			<text x="52" y="281" style="font-family: Fredoka; font-weight:700; font-size: 12px;fill: rgb(25%,34%,25%); stroke:none;" transform="translate(0,562) scale(1,-1)">The team responds</text>
+			<text x="254" y="282" style="font-family: Inter; font-weight:700; font-size: 8px;fill: rgb(35%,46%,50%); stroke:none;" transform="translate(0,564) scale(1,-1)">08:00-10:30</text>
+			<text x="52" y="265" style="font-family: Inter; font-weight:400; font-size: 8.2px;fill: rgb(10%,12%,10%); stroke:none;" transform="translate(0,530) scale(1,-1)">Revise, solve, compromise and finish the transformation.</text>
+			<path d="M 32,250 L 32,247 Z" style="stroke: rgb(35%,46%,50%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="29 248, 35 248, 32 245" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(35%,46%,50%); fill-rule: evenodd;"/>
+			<rect x="15" y="200" width="330" height="46" rx="5" ry="5" style="stroke: rgb(86%,88%,85%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="15" y="200" width="5" height="46" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(35%,46%,50%); fill-rule: evenodd;"/>
+			<text x="27" y="229" style="font-family: Fredoka; font-weight:700; font-size: 13px;fill: rgb(25%,34%,25%); stroke:none;" transform="translate(0,458) scale(1,-1)">07</text>
+			<text x="52" y="230" style="font-family: Fredoka; font-weight:700; font-size: 12px;fill: rgb(25%,34%,25%); stroke:none;" transform="translate(0,460) scale(1,-1)">Reveal + price clock</text>
+			<text x="254" y="231" style="font-family: Inter; font-weight:700; font-size: 8px;fill: rgb(35%,46%,50%); stroke:none;" transform="translate(0,462) scale(1,-1)">10:30-12:00</text>
+			<text x="52" y="214" style="font-family: Inter; font-weight:400; font-size: 8.2px;fill: rgb(10%,12%,10%); stroke:none;" transform="translate(0,428) scale(1,-1)">Before/after, valuation, listing and starting price.</text>
+			<path d="M 32,199 L 32,196 Z" style="stroke: rgb(35%,46%,50%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="29 197, 35 197, 32 194" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(35%,46%,50%); fill-rule: evenodd;"/>
+			<rect x="15" y="149" width="330" height="46" rx="5" ry="5" style="stroke: rgb(86%,88%,85%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="15" y="149" width="5" height="46" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(35%,46%,50%); fill-rule: evenodd;"/>
+			<text x="27" y="178" style="font-family: Fredoka; font-weight:700; font-size: 13px;fill: rgb(25%,34%,25%); stroke:none;" transform="translate(0,356) scale(1,-1)">08</text>
+			<text x="52" y="179" style="font-family: Fredoka; font-weight:700; font-size: 12px;fill: rgb(25%,34%,25%); stroke:none;" transform="translate(0,358) scale(1,-1)">The race to sell</text>
+			<text x="254" y="180" style="font-family: Inter; font-weight:700; font-size: 8px;fill: rgb(35%,46%,50%); stroke:none;" transform="translate(0,360) scale(1,-1)">12:00-16:00</text>
+			<text x="52" y="163" style="font-family: Inter; font-weight:400; font-size: 8.2px;fill: rgb(10%,12%,10%); stroke:none;" transform="translate(0,326) scale(1,-1)">Buyers, objections, elapsed days and price changes.</text>
+			<path d="M 32,148 L 32,145 Z" style="stroke: rgb(35%,46%,50%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="29 146, 35 146, 32 143" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(35%,46%,50%); fill-rule: evenodd;"/>
+			<rect x="15" y="98" width="330" height="46" rx="5" ry="5" style="stroke: rgb(86%,88%,85%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="15" y="98" width="5" height="46" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(35%,46%,50%); fill-rule: evenodd;"/>
+			<text x="27" y="127" style="font-family: Fredoka; font-weight:700; font-size: 13px;fill: rgb(25%,34%,25%); stroke:none;" transform="translate(0,254) scale(1,-1)">09</text>
+			<text x="52" y="128" style="font-family: Fredoka; font-weight:700; font-size: 12px;fill: rgb(25%,34%,25%); stroke:none;" transform="translate(0,256) scale(1,-1)">Outcome + next chapter</text>
+			<text x="254" y="129" style="font-family: Inter; font-weight:700; font-size: 8px;fill: rgb(35%,46%,50%); stroke:none;" transform="translate(0,258) scale(1,-1)">16:00-18:00</text>
+			<text x="52" y="112" style="font-family: Inter; font-weight:400; font-size: 8.2px;fill: rgb(10%,12%,10%); stroke:none;" transform="translate(0,224) scale(1,-1)">Confirm the sale or honest unsold status; show the tally.</text>
+			<rect x="357" y="379" width="128" height="173" rx="6" ry="6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,93%,89%); fill-rule: evenodd;"/>
+			<text x="368" y="531" style="font-family: Fredoka; font-weight:700; font-size: 13px;fill: rgb(25%,34%,25%); stroke:none;" transform="translate(0,1062) scale(1,-1)">Story support</text>
+			<text x="368" y="511" style="font-family: Inter; font-weight:400; font-size: 9px;fill: rgb(10%,12%,10%); stroke:none;" transform="translate(0,1022) scale(1,-1)">Use only when it</text>
+			<text x="368" y="499" style="font-family: Inter; font-weight:400; font-size: 9px;fill: rgb(10%,12%,10%); stroke:none;" transform="translate(0,998) scale(1,-1)">advances the active</text>
+			<text x="368" y="487" style="font-family: Inter; font-weight:400; font-size: 9px;fill: rgb(10%,12%,10%); stroke:none;" transform="translate(0,974) scale(1,-1)">furniture story.</text>
+			<text x="368" y="467" style="font-family: Inter; font-weight:400; font-size: 9px;fill: rgb(10%,12%,10%); stroke:none;" transform="translate(0,934) scale(1,-1)">History: a past lesson</text>
+			<text x="368" y="455" style="font-family: Inter; font-weight:400; font-size: 9px;fill: rgb(10%,12%,10%); stroke:none;" transform="translate(0,910) scale(1,-1)">makes today’s choice</text>
+			<text x="368" y="443" style="font-family: Inter; font-weight:400; font-size: 9px;fill: rgb(10%,12%,10%); stroke:none;" transform="translate(0,886) scale(1,-1)">meaningful.</text>
+			<text x="368" y="423" style="font-family: Inter; font-weight:400; font-size: 9px;fill: rgb(10%,12%,10%); stroke:none;" transform="translate(0,846) scale(1,-1)">Vlog / warehouse: real</text>
+			<text x="368" y="411" style="font-family: Inter; font-weight:400; font-size: 9px;fill: rgb(10%,12%,10%); stroke:none;" transform="translate(0,822) scale(1,-1)">work, competing</text>
+			<text x="368" y="399" style="font-family: Inter; font-weight:400; font-size: 9px;fill: rgb(10%,12%,10%); stroke:none;" transform="translate(0,798) scale(1,-1)">demands and team</text>
+			<text x="368" y="387" style="font-family: Inter; font-weight:400; font-size: 9px;fill: rgb(10%,12%,10%); stroke:none;" transform="translate(0,774) scale(1,-1)">character.</text>
+			<rect x="357" y="220" width="128" height="147" rx="6" ry="6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(89%,92%,93%); fill-rule: evenodd;"/>
+			<text x="368" y="347" style="font-family: Fredoka; font-weight:700; font-size: 13px;fill: rgb(35%,46%,50%); stroke:none;" transform="translate(0,694) scale(1,-1)">Always return</text>
+			<text x="368" y="327" style="font-family: Inter; font-weight:400; font-size: 9px;fill: rgb(10%,12%,10%); stroke:none;" transform="translate(0,654) scale(1,-1)">Back to the piece, the</text>
+			<text x="368" y="315" style="font-family: Inter; font-weight:400; font-size: 9px;fill: rgb(10%,12%,10%); stroke:none;" transform="translate(0,630) scale(1,-1)">decision and its</text>
+			<text x="368" y="303" style="font-family: Inter; font-weight:400; font-size: 9px;fill: rgb(10%,12%,10%); stroke:none;" transform="translate(0,606) scale(1,-1)">consequences.</text>
+			<text x="368" y="281" style="font-family: Inter; font-weight:400; font-size: 9px;fill: rgb(10%,12%,10%); stroke:none;" transform="translate(0,562) scale(1,-1)">The price clock is story</text>
+			<text x="368" y="269" style="font-family: Inter; font-weight:400; font-size: 9px;fill: rgb(10%,12%,10%); stroke:none;" transform="translate(0,538) scale(1,-1)">time across days.</text>
+			<text x="368" y="257" style="font-family: Inter; font-weight:400; font-size: 9px;fill: rgb(10%,12%,10%); stroke:none;" transform="translate(0,514) scale(1,-1)">Segment times are</text>
+			<text x="368" y="245" style="font-family: Inter; font-weight:400; font-size: 9px;fill: rgb(10%,12%,10%); stroke:none;" transform="translate(0,490) scale(1,-1)">screen time in the edit.</text>
+			<rect x="357" y="98" width="128" height="110" rx="6" ry="6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,93%,89%); fill-rule: evenodd;"/>
+			<text x="368" y="188" style="font-family: Fredoka; font-weight:700; font-size: 13px;fill: rgb(25%,34%,25%); stroke:none;" transform="translate(0,376) scale(1,-1)">The future</text>
+			<text x="368" y="168" style="font-family: Inter; font-weight:400; font-size: 9px;fill: rgb(10%,12%,10%); stroke:none;" transform="translate(0,336) scale(1,-1)">Let the outcome reveal</text>
+			<text x="368" y="156" style="font-family: Inter; font-weight:400; font-size: 9px;fill: rgb(10%,12%,10%); stroke:none;" transform="translate(0,312) scale(1,-1)">where Fresh Start</text>
+			<text x="368" y="144" style="font-family: Inter; font-weight:400; font-size: 9px;fill: rgb(10%,12%,10%); stroke:none;" transform="translate(0,288) scale(1,-1)">stands now and what</text>
+			<text x="368" y="132" style="font-family: Inter; font-weight:400; font-size: 9px;fill: rgb(10%,12%,10%); stroke:none;" transform="translate(0,264) scale(1,-1)">comes next. Resolve</text>
+			<text x="368" y="120" style="font-family: Inter; font-weight:400; font-size: 9px;fill: rgb(10%,12%,10%); stroke:none;" transform="translate(0,240) scale(1,-1)">today’s promise first.</text>
+			<rect x="15" y="12" width="470" height="64" rx="6" ry="6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(25%,34%,25%); fill-rule: evenodd;"/>
+			<text x="27" y="57" style="font-family: Inter; font-weight:700; font-size: 10px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,114) scale(1,-1)">Story and editorial arrangement: Shannon J. Love + the LoveYOU production team.</text>
+			<text x="27" y="30" style="font-family: Inter; font-weight:400; font-size: 8.5px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,60) scale(1,-1)">No manufactured conflict. Real prices, real chronology, truthful outcomes. Historical and vlog inserts have no</text>
+			<text x="27" y="19" style="font-family: Inter; font-weight:400; font-size: 8.5px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,38) scale(1,-1)">fixed quota.</text>
+		</g>
+	</g>
+</svg>
+</div><div class="mobile-diagram"><article><h3>1. Cold open</h3><p><b>00:00–00:30</b> · A real high-stakes glimpse. Will this piece pay off?</p><p>Promise the tension; do not reveal the sale.</p></article><article><h3>2. The find + the promise</h3><p><b>00:30–01:30</b> · Meet the piece, its source and the goal.</p><p>Show the before, acquisition cost and why it matters.</p></article><article><h3>3. The team makes a plan</h3><p><b>01:30–03:00</b> · Assess condition, potential value and the restoration bet.</p><p>Set the budget, roles and business stakes.</p></article><article><h3>4. The work begins</h3><p><b>03:00–06:00</b> · Follow the craft, materials and first attempt.</p><p>Keep spending and progress visible.</p></article><article><h3>5. A test of the plan</h3><p><b>06:00–08:00</b> · A real discovery, constraint or consequential choice.</p><p>If no setback occurs, show the honest decision.</p></article><article><h3>6. The team responds</h3><p><b>08:00–10:30</b> · Revise, solve, compromise and finish the transformation.</p><p>Every update changes the situation.</p></article><article><h3>7. Reveal + price clock</h3><p><b>10:30–12:00</b> · Before/after, valuation, listing and starting price.</p><p>The 24-hour price-drop clock starts here.</p></article><article><h3>8. The race to sell</h3><p><b>12:00–16:00</b> · Buyers, objections, elapsed days and price changes.</p><p>Compress real time; disclose each relevant price step.</p></article><article><h3>9. Outcome + next chapter</h3><p><b>16:00–18:00</b> · Confirm the sale or honest unsold status; show the tally.</p><p>Reflect, connect the future and invite the next episode.</p></article></div></section><section id="s4"><h2>Turn the format into a workable production</h2>
+<h3>Lock the operating rules</h3>
+<ul><li><b>Price clock:</b> warehouse proposes the daily percentage; Karl approves. Decide current-price compounding versus another rule, start time, daily tag/listing updates and price floor. Ten percent is still an example.</li><li><b>Budget and tally:</b> agree acquisition/restoration limits and overrun approvals. Define whether labor, transport and selling fees are included; label a limited cost tally accurately.</li><li><b>Real outcomes:</b> define what happens if the piece never sells, is withdrawn or takes longer than planned. Show an accurate status and revisit when warranted; never stage a sale for an ending.</li><li><b>Capture:</b> crew covers planned scenes; a designated liaison flags key changes. Assign daily price shots, buyer releases, sale confirmation and backup coverage. Do not delay customers to accommodate filming.</li></ul>
+<h3>Protect everyone’s working capacity</h3>
+<p><b>LoveYOU:</b> story development and arrangement, shoot requests, interviews, production coordination, consolidated notes and the series action log. <b>Fresh Start:</b> business decisions, access, operational facts and feasibility. <b>Lauren:</b> Creative Director and Editor, contributing brand knowledge and scoped capture/editing work within agreed capacity; confirm additional editing and finishing support rather than assuming unlimited availability.</p>
+<p>Proposed rhythm: one short planning check-in; one concise capture plan; one liaison for time-sensitive updates; one consolidated review with an agreed response window. Document final release approval and the escalation path when production and operations conflict.</p>
+<h3>Readiness and schedule</h3>
+<p>Confirm media access and verified backups; review the archive and development samples; resolve chronology, factual claims and episode numbering; then map story gaps and targeted interviews. Rebuild the first two rough cuts, notes, interviews, revised cuts and approvals around available material. Reconfirm the old December interview dates rather than carrying them forward.</p>
+<p>Before shooting: approve scope/resources, production coverage and safe access, crew, separate audio, travel and releases. Before publishing: clear music/archive/participants, approve facts and sensitive disclosures, complete finishing/QC and confirm channel ownership. The three-day/three-piece trip remains a proposal.</p>
+</section><section id="s5"><h2>YouTube lessons: apply, test, verify</h2>
+<table><tr><th>Reference idea</th><th>Fresh Start application</th></tr>
+<tr><td data-label="Reference idea">Creator comparisons</td><td data-label="Fresh Start application">Use MrBeast, Yes Theory, Channel 5, VICE, Johnny Harris, MagnatesMedia and Fern as optional craft references: stakes, access, visual explanation and character. Their rankings, subscriber counts and monetization ratings are not adopted.</td></tr>
+<tr><td data-label="Reference idea">Episode length / structure</td><td data-label="Fresh Start application">The graphic spans 12–18, 18–30, 30–45 and 45–90 minutes and a long-form act structure. Test our 18-minute map; preserve the hook, decisions, human story and payoff without stretching footage to fill a category.</td></tr>
+<tr><td data-label="Reference idea">Audience demographics</td><td data-label="Fresh Start application">Treat the graphic’s age, education, income and TV-viewing profile as unverified. Establish Fresh Start’s audience from its own available analytics and customer/viewer feedback.</td></tr>
+<tr><td data-label="Reference idea">Thumbnail + title</td><td data-label="Fresh Start application">Test a clear furniture transformation or genuine human reaction, a readable focal point and minimal text. Use curiosity, a real constraint or a verified number. The image/title must match the episode. Capture thumbnail options during the shoot. [2]</td></tr>
+<tr><td data-label="Reference idea">Revenue diversity</td><td data-label="Fresh Start application">Explore suitable sponsors, disclosed affiliate relationships, advertising if eligible, and later memberships, products or licensing. Confirm rights, staff capacity and audience fit first; use no assumed income mix, CPM or revenue promise.</td></tr>
+<tr><td data-label="Reference idea">Consistency + franchise</td><td data-label="Fresh Start application">Repeat the audience promise and recognizable format; set a cadence the team can sustain. Build connection across episodes and invite viewers into the next story.</td></tr></table>
+<h3>Pilot review: proposed 7-day and 28-day check-ins</h3>
+<p>Production records impressions/CTR by traffic source where available, first-30-second retention, average view duration/percentage viewed, segment dips/spikes and viewer comments. Read the opening alongside the title/thumbnail promise. YouTube notes that retention typically takes 1–2 days to process, and highlighted key moments require sufficient views. [1]</p>
+<p>Track new, casual and regular viewers over time; do not use “regular viewer” growth as an immediate pilot pass/fail test because it reflects sustained viewing. [3] Add production hours/cost, warehouse interruption and attributable inquiries where measurable. Agree a baseline before setting targets; no universal success threshold is assumed.</p>
+<p class="note">Packaging example to test only if true: “Can this discarded dresser beat the price clock?” Thumbnail: the actual piece and a genuine before/after or decision moment. Avoid unsupported dollar values or a false deadline.</p>
+</section><section id="s6"><h2>Decisions, owners and next actions</h2>
+<table><tr><th>Decision / deliverable</th><th>Proposed lead</th><th>Due</th></tr>
+<tr><td data-label="Decision / deliverable">Pilot segment map, runtime range and story layers</td><td data-label="Proposed lead">Shannon / production</td><td data-label="Due">Set in meeting</td></tr>
+<tr><td data-label="Decision / deliverable">First pieces, pricing, restoration and unsold rules</td><td data-label="Proposed lead">Karl / warehouse + production</td><td data-label="Due">Set in meeting</td></tr>
+<tr><td data-label="Decision / deliverable">Production editor, liaison, capture and review limits</td><td data-label="Proposed lead">Shannon + Karl + Lauren</td><td data-label="Due">Set in meeting</td></tr>
+<tr><td data-label="Decision / deliverable">Footage access, backup, facts and interview gaps</td><td data-label="Proposed lead">Media contact + production</td><td data-label="Due">Set in meeting</td></tr>
+<tr><td data-label="Decision / deliverable">First payment must be made this week; confirm arrangements and responsible contact</td><td data-label="Proposed lead">Authorized payment contact — confirm in meeting</td><td data-label="Due">This week</td></tr><tr><td data-label="Decision / deliverable">Scope, start trigger, crew and shoot/post resources</td><td data-label="Proposed lead">Authorized decision-makers</td><td data-label="Due">Set in meeting</td></tr>
+<tr><td data-label="Decision / deliverable">Releases, music, safe access and release approval</td><td data-label="Proposed lead">Production + Fresh Start</td><td data-label="Due">Before use</td></tr>
+<tr><td data-label="Decision / deliverable">Packaging options, analytics owner and pilot review</td><td data-label="Proposed lead">Production + channel owner</td><td data-label="Due">Set in meeting</td></tr>
+<tr><td data-label="Decision / deliverable">Revised calendar, shared workspace and next check-in</td><td data-label="Proposed lead">Production coordinator</td><td data-label="Due">Set in meeting</td></tr></table>
+<h3>Also assign or explicitly defer</h3>
+<p>Confirm channel/series naming, season size and episode labels; evaluate customer stories/casting, intake, office clearouts, rentals, cataloging and expansion as relevant story opportunities. Verify any time-sensitive student move-out opportunity. Reconcile existing promo and sample material, missing media and consent before use. Choose one mobile-accessible team space for the current agenda, calendar, approved cuts and action log.</p>
+<h3>Evidence and source notes</h3>
+<p>The attached <i>YouTube Analytics Web Docu-Series</i> infographic supplies the creative reference. It lists broad source labels without traceable studies for its rankings, star ratings, demographic profile, length claims or income percentages. Those claims are discussion inputs, not verified Fresh Start forecasts. The segment diagram and 18-minute timing are original proposals adapted to this project.</p>
+<p>Project basis: the latest team agenda, November 30 handoff, November 20 Junk to Sold treatment, and Shannon’s December 1 direction. The established Fresh Start design system is retained. No new booking, budget or team assignment is asserted as approved.</p>
+<p class="sources">Official YouTube references, checked December 1, 2026:<br>[1] <a href="https://support.google.com/youtube/answer/9314415?hl=en">Measure key moments for audience retention</a><br>[2] <a href="https://support.google.com/youtube/answer/12340300?hl=en">Thumbnail &amp; title tips</a><br>[3] <a href="https://support.google.com/youtube/answer/13615784?hl=en">New, casual &amp; regular viewers tips</a></p>
+</section></main><footer>Fresh Start Furniture Story · LoveYOU · Proposed team working agenda</footer><script>
+(function(){
+const url='https://shannonjlove.github.io/fresh-start/agenda-2026-12-01.html';
+const status=document.getElementById('share-status');
+document.getElementById('share-agenda').addEventListener('click',async function(){
+ try{
+  if(navigator.share){await navigator.share({title:'Fresh Start team agenda',text:'Junk to Sold episode format and meeting decisions',url:url});status.textContent='Share sheet opened.';}
+  else if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(url);status.textContent='Agenda link copied.';}
+  else{status.textContent='Copy this link to share: '+url;}
+ }catch(error){status.textContent=error.name==='AbortError'?'Sharing cancelled.':'Copy this link to share: '+url;}
+});
+document.getElementById('download-agenda').addEventListener('click',function(){
+ const copy=document.documentElement.cloneNode(true);copy.querySelector('#share-status').textContent='';
+ const blob=new Blob(['<!doctype html>\n'+copy.outerHTML],{type:'text/html;charset=utf-8'});
+ const link=document.createElement('a');link.href=URL.createObjectURL(blob);link.download='211100__2026-12-01__fresh-start-team-agenda__FS-AGENDA-2026-12-01__v007.html';
+ document.body.appendChild(link);link.click();link.remove();setTimeout(function(){URL.revokeObjectURL(link.href)},1000);
+ status.textContent='HTML download requested. Fonts may use your internet connection.';
+});
+})();
+</script></body></html>

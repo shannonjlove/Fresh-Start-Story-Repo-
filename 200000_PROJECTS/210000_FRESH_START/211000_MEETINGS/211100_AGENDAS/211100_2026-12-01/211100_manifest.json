@@ -10,6 +10,16 @@
       "source_commit": "82b98772ee66b4a4be77d6447fbc7d32400205ee",
       "source_path": "fresh-start/agenda-2026-12-01.html",
       "saved_at_utc": "2026-12-02T02:10:21.322977+00:00"
+    },
+    {
+      "version": 2,
+      "sha256": "56fc8f7ea4711ab89257310fe0c964320d3897662061d680d7c7c766da5b08f6",
+      "pdf_sha256": "47f38262a614a50a9599d98bc26851faf7fc766d3636e2988c5733de44b5ccc7",
+      "html": "211100__2026-12-01__fresh-start-team-agenda__FS-AGENDA-2026-12-01__v002__56fc8f7e.html",
+      "pdf": "211100__2026-12-01__fresh-start-team-agenda__FS-AGENDA-2026-12-01__v002__56fc8f7e.pdf",
+      "source_commit": "c1c30e9ff9241fbb4b17c721e8a082546e8f794d",
+      "source_path": "fresh-start/agenda-2026-12-01.html",
+      "saved_at_utc": "2026-12-03T00:36:10.251236+00:00"
     }
   ]
 }
